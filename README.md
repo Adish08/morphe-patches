@@ -1,12 +1,23 @@
 # Morphe Patches
 
-Custom Morphe patches for Android applications (including **Jain Panchang** `com.jaindarshan.panchangtithi` and more).
+Custom Morphe patches for Android applications (**Jain Panchang**, **One4Wall**, and more).
 
-📦 [Add this source in Morphe Manager](https://morphe.software/add-source?github=adish08/morphe-patches) · 📥 [Releases](https://github.com/adish08/morphe-patches/releases)
+<a href="https://morphe.software/add-source?github=adish08/morphe-patches">
+  <img src="https://github.com/MorpheApp/morphe-patches-template/raw/main/.github/assets/add-to-morphe.svg" alt="Add to Morphe" height="36" />
+</a>
 
 ---
 
 ## 📱 Supported Apps & Patches
+
+### One4Wall (`one4studio.wallpaper.one4wall` v5.2.44+)
+
+| Patch | Default | What it does |
+|-------|---------|--------------|
+| **Unlock Pro** | on | Forces `AccessState` status to `ConfirmedPro` and marks RevenueCat entitlements as active |
+| **GmsCore support** | on | Redirects Google Play Services calls to MicroG/GmsCore (`app.revanced.android.gms`) for Google login without root |
+
+Compatibility: `one4studio.wallpaper.one4wall` `5.2.44`+ (`.apks` / `.xapk`) — [Download from APKPure](https://apkpure.net/one4wall-ai-wallpapers/one4studio.wallpaper.one4wall/download).
 
 ### Jain Panchang (`com.jaindarshan.panchangtithi` v10.2)
 
