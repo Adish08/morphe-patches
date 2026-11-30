@@ -1,6 +1,6 @@
 # Morphe Patches
 
-Custom Morphe patches for Android applications (**Jain Panchang**, **One4Wall**, and more).
+Custom Morphe patches for Android applications (**Jain Panchang**, **One4Wall**, **LingQ**, and more).
 
 <a href="https://morphe.software/add-source?github=adish08/morphe-patches">
   <img src="https://github.com/MorpheApp/morphe-patches-template/raw/main/.github/assets/add-to-morphe.svg" alt="Add to Morphe" height="36" />
@@ -9,6 +9,14 @@ Custom Morphe patches for Android applications (**Jain Panchang**, **One4Wall**,
 ---
 
 ## 📱 Supported Apps & Patches
+
+### LingQ (`com.linguist` v7.0.36+)
+
+| Patch | Default | What it does |
+|-------|---------|--------------|
+| **Unlock Premium** | on | Forces `AccountTier` to `PLUS` (`lifetimePremium=true`), clears `ProfileAccount.cardsLimit`, and marks `SubscriptionDetails` premium flags active |
+
+Compatibility: `com.linguist` `7.0.36`+ (`.apkm` split bundle).
 
 ### One4Wall (`one4studio.wallpaper.one4wall` v5.2.44+)
 

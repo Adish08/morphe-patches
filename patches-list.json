@@ -91,6 +91,40 @@
       "options": []
     },
     {
+      "name": "Unlock Premium",
+      "description": "Forces LingQ account tier to PLUS with lifetime premium and removes local card limits.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.linguist",
+          "name": "LingQ",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#2F7CF6",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "7.0.36",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 32,
+              "description": "Verified build"
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Unlock Pro",
       "description": "Forces AccessState status to ConfirmedPro and marks RevenueCat entitlements as active.",
       "default": true,

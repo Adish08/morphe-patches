@@ -14,4 +14,15 @@ object Constants {
             AppTarget(version = "10.2")
         )
     )
+
+    val COMPATIBILITY_LINGQ = Compatibility(
+        name = "LingQ",
+        packageName = "com.linguist",
+        apkFileType = ApkFileType.APKM,
+        appIconColor = 0x2F7CF6,
+        targets = listOf(
+            AppTarget(version = "7.0.36", minSdk = 32, description = "Verified build"),
+            AppTarget(version = null, isExperimental = true),
+        )
+    )
 }
