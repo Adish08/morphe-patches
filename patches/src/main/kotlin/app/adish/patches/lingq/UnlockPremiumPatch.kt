@@ -6,30 +6,37 @@ import app.morphe.patcher.extensions.InstructionExtensions.instructions
 import app.morphe.patcher.patch.patch
 import app.morphe.patcher.util.returnEarly
 
-private const val ACCOUNT_TIER_PATCH_SMALI = """
+private const val ACCOUNT_TIER_DEFAULT_SMALI = """
     const-string v0, "PLUS"
     iput-object v0, p0, Lcom/lingq/core/domain/user/account/model/AccountTier;->b:Ljava/lang/String;
     sget-object v0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
     iput-object v0, p0, Lcom/lingq/core/domain/user/account/model/AccountTier;->c:Ljava/lang/Boolean;
 """
 
-private const val PROFILE_ACCOUNT_PATCH_SMALI = """
-    const/4 v0, 0x0
-    iput-object v0, p0, Lcom/lingq/core/domain/user/account/model/ProfileAccount;->h:Ljava/lang/Integer;
-    iput-boolean v0, p0, Lcom/lingq/core/domain/user/account/model/ProfileAccount;->l:Z
-    new-instance v0, Lcom/lingq/core/domain/user/account/model/AccountTier;
-    invoke-direct {v0}, Lcom/lingq/core/domain/user/account/model/AccountTier;-><init>()V
-    iput-object v0, p0, Lcom/lingq/core/domain/user/account/model/ProfileAccount;->j:Lcom/lingq/core/domain/user/account/model/AccountTier;
-    iput-object v0, p0, Lcom/lingq/core/domain/user/account/model/ProfileAccount;->m:Lcom/lingq/core/domain/user/account/model/AccountTier;
+private const val ACCOUNT_TIER_SERIALIZER_PARAMS_SMALI = """
+    const-string p3, "PLUS"
+    sget-object p4, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
 """
 
-private const val SUBSCRIPTION_DETAILS_PATCH_SMALI = """
-    sget-object v0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-    iput-object v0, p0, Lcom/lingq/core/domain/user/account/model/SubscriptionDetails;->h:Ljava/lang/Boolean;
-    iput-object v0, p0, Lcom/lingq/core/domain/user/account/model/SubscriptionDetails;->n:Ljava/lang/Boolean;
-    iput-object v0, p0, Lcom/lingq/core/domain/user/account/model/SubscriptionDetails;->o:Ljava/lang/Boolean;
-    iput-object v0, p0, Lcom/lingq/core/domain/user/account/model/SubscriptionDetails;->p:Ljava/lang/Boolean;
-    iput-object v0, p0, Lcom/lingq/core/domain/user/account/model/SubscriptionDetails;->q:Ljava/lang/Boolean;
+private const val PROFILE_ACCOUNT_PARAMS_SMALI = """
+    const/16 p8, 0x0
+    const/16 p12, 0x0
+    new-instance p10, Lcom/lingq/core/domain/user/account/model/AccountTier;
+    invoke-direct/range {p10 .. p10}, Lcom/lingq/core/domain/user/account/model/AccountTier;-><init>()V
+    move-object/from16 p13, p10
+"""
+
+private const val PROFILE_ACCOUNT_SERIALIZER_PARAMS_SMALI = """
+    or-int/lit16 p1, p1, 0x1a80
+    const/16 p9, 0x0
+    const/16 p13, 0x0
+    new-instance p11, Lcom/lingq/core/domain/user/account/model/AccountTier;
+    invoke-direct/range {p11 .. p11}, Lcom/lingq/core/domain/user/account/model/AccountTier;-><init>()V
+    move-object/from16 p14, p11
+"""
+
+private const val SUBSCRIPTION_DETAILS_PARAMS_SMALI = """
+    sget-object p8, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
 """
 
 @Suppress("unused")
@@ -43,31 +50,23 @@ val unlockLingqPremiumPatch = patch(
     execute {
         ProfileAccountIsPremiumFingerprint.method.returnEarly(true)
 
-        listOf(
-            AccountTierDefaultConstructorFingerprint,
-            AccountTierSerializerConstructorFingerprint,
-        ).forEach { fp ->
-            fp.method.apply {
-                addInstructions(instructions.lastIndex, ACCOUNT_TIER_PATCH_SMALI)
-            }
+        AccountTierDefaultConstructorFingerprint.method.apply {
+            addInstructions(instructions.lastIndex, ACCOUNT_TIER_DEFAULT_SMALI)
         }
+        AccountTierSerializerConstructorFingerprint.method.addInstructions(
+            0,
+            ACCOUNT_TIER_SERIALIZER_PARAMS_SMALI,
+        )
 
-        listOf(
-            ProfileAccountConstructorFingerprint,
-            ProfileAccountSerializerConstructorFingerprint,
-        ).forEach { fp ->
-            fp.method.apply {
-                addInstructions(instructions.lastIndex, PROFILE_ACCOUNT_PATCH_SMALI)
-            }
-        }
+        ProfileAccountConstructorFingerprint.method.addInstructions(0, PROFILE_ACCOUNT_PARAMS_SMALI)
+        ProfileAccountSerializerConstructorFingerprint.method.addInstructions(
+            0,
+            PROFILE_ACCOUNT_SERIALIZER_PARAMS_SMALI,
+        )
 
-        listOf(
-            SubscriptionDetailsConstructorFingerprint,
-            SubscriptionDetailsSerializerConstructorFingerprint,
-        ).forEach { fp ->
-            fp.method.apply {
-                addInstructions(instructions.lastIndex, SUBSCRIPTION_DETAILS_PATCH_SMALI)
-            }
-        }
+        SubscriptionDetailsConstructorFingerprint.method.addInstructions(
+            0,
+            SUBSCRIPTION_DETAILS_PARAMS_SMALI,
+        )
     }
 }

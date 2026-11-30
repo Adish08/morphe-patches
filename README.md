@@ -21,6 +21,7 @@ Custom Morphe patches for Android applications (**Jain Panchang**, **One4Wall**,
 | Patch | Default | What it does |
 |-------|---------|--------------|
 | **Unlock Premium** | on | Forces `AccountTier` to `PLUS` (`lifetimePremium=true`), clears `ProfileAccount.cardsLimit`, and marks `SubscriptionDetails` premium flags active |
+| **GmsCore support** | on | Redirects Google Play Services calls to MicroG/GmsCore (`app.revanced.android.gms`) for Google login without root |
 
 Compatibility: `com.linguist` `7.0.36`+ (`.apkm` split bundle).
 
