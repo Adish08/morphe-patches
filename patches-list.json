@@ -3,6 +3,97 @@
   "version": "1.0.0",
   "patches": [
     {
+      "name": "Disable update check",
+      "description": "Disables Play Store update checks by setting android:versionCode to Int.MAX_VALUE.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "one4studio.wallpaper.one4wall",
+          "name": "One4Wall",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#12102A",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "5.2.44",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": "Verified build for this proof of concept"
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        },
+        {
+          "packageName": "com.linguist",
+          "name": "LingQ",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#2F7CF6",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "7.0.36",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 32,
+              "description": "Verified build"
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        },
+        {
+          "packageName": "com.jaindarshan.panchangtithi",
+          "name": "Jain Panchang",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#D50000",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "10.4.2",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": "Verified build"
+            },
+            {
+              "version": "10.2",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "GmsCore support",
       "description": "Allows One4Wall to use MicroG/GmsCore for Google login without root.",
       "default": true,
@@ -52,9 +143,23 @@
           "formFactor": "MOBILE",
           "targets": [
             {
+              "version": "10.4.2",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": "Verified build"
+            },
+            {
               "version": "10.2",
               "versionCodes": null,
               "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
               "minSdk": null,
               "description": null
             }
@@ -79,9 +184,23 @@
           "formFactor": "MOBILE",
           "targets": [
             {
+              "version": "10.4.2",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": "Verified build"
+            },
+            {
               "version": "10.2",
               "versionCodes": null,
               "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
               "minSdk": null,
               "description": null
             }

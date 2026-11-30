@@ -10,6 +10,12 @@ Custom Morphe patches for Android applications (**Jain Panchang**, **One4Wall**,
 
 ## 📱 Supported Apps & Patches
 
+### Universal (All Supported Apps)
+
+| Patch | Default | What it does |
+|-------|---------|--------------|
+| **Disable update check** | on | Sets `android:versionCode` to `2147483647` so Play Store does not prompt for or overwrite the patched app with updates |
+
 ### LingQ (`com.linguist` v7.0.36+)
 
 | Patch | Default | What it does |
@@ -27,7 +33,7 @@ Compatibility: `com.linguist` `7.0.36`+ (`.apkm` split bundle).
 
 Compatibility: `one4studio.wallpaper.one4wall` `5.2.44`+ (`.apks` / `.xapk`) — [Download from APKPure](https://apkpure.net/one4wall-ai-wallpapers/one4studio.wallpaper.one4wall/download).
 
-### Jain Panchang (`com.jaindarshan.panchangtithi` v10.2)
+### Jain Panchang (`com.jaindarshan.panchangtithi` v10.2 / v10.4.2)
 
 | Patch | Default | What it does |
 |-------|---------|--------------|
