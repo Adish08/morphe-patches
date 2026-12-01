@@ -79,7 +79,7 @@ Compatibility: `com.jaindarshan.panchangtithi` `10.2` (APKS split bundle).
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.2.1](https://github.com/Adish08/morphe-patches/releases/tag/v1.2.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;39 patches total
+> **[v1.2.2](https://github.com/Adish08/morphe-patches/releases/tag/v1.2.2)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;40 patches total
 <details open>
 <summary>📦 One4Wall&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
@@ -135,7 +135,7 @@ Compatibility: `com.jaindarshan.panchangtithi` `10.2` (APKS split bundle).
 </details>
 
 <details open>
-<summary>📦 AstroSage Kundli&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
+<summary>📦 AstroSage Kundli&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
 <br>
 
 **🎯 Supported versions:**
@@ -148,6 +148,7 @@ Compatibility: `com.jaindarshan.panchangtithi` `10.2` (APKS split bundle).
 |----------|----------------|-----------|
 | [Disable update check](#disable-update-check) | Disables Play Store update checks by setting android:versionCode to Int.MAX_VALUE. |  |
 | [GmsCore support](#gmscore-support) | Allows AstroSage Kundli to use MicroG/GmsCore for Google login without root. |  |
+| [Spoof app identity](#spoof-app-identity) | Spoofs AstroSage original package name and release signature hash for AI chat and login APIs. |  |
 | [Unlock Premium](#unlock-premium) | Sets AstroSage active user plan to Dhruv/top-tier (plan 11) and removes plan-gated ads. |  |
 
 </details>

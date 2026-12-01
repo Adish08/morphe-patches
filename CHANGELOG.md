@@ -1,3 +1,9 @@
+## [1.2.2](https://github.com/Adish08/morphe-patches/compare/v1.2.1...v1.2.2) (2026-12-01)
+
+### 🐛 Bug Fixes
+
+* **astrosage:** spoof original package name and release signature hash for AI & login APIs ([e57873d](https://github.com/Adish08/morphe-patches/commit/e57873d141cf8f98cd4869aabf6d7a9bcc2b5520))
+
 ## [1.2.1](https://github.com/Adish08/morphe-patches/compare/v1.2.0...v1.2.1) (2026-12-01)
 
 ### 🐛 Bug Fixes
