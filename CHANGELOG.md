@@ -1,3 +1,9 @@
+## [1.2.1](https://github.com/Adish08/morphe-patches/compare/v1.2.0...v1.2.1) (2026-12-01)
+
+### 🐛 Bug Fixes
+
+* match CredentialProviderFrameworkImpl via CredManProvService tag for AstroSage ([3b08eed](https://github.com/Adish08/morphe-patches/commit/3b08eed7f229c14255d3989dcb65c3c5ebf937f2))
+
 ## [1.2.0](https://github.com/Adish08/morphe-patches/compare/v1.1.0...v1.2.0) (2026-12-01)
 
 ### 🐛 Bug Fixes
