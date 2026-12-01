@@ -69,7 +69,24 @@ Compatibility: `com.jaindarshan.panchangtithi` `10.2` (APKS split bundle).
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.0.0](https://github.com/Adish08/morphe-patches/releases/tag/v1.0.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;2 patches total
+> **[v1.1.0](https://github.com/Adish08/morphe-patches/releases/tag/v1.1.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;4 patches total
+<details open>
+<summary>📦 One4Wall&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 5.2.44 |
+| :---: |
+| Verified build for this proof of concept |  |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [GmsCore support](#gmscore-support) | Allows One4Wall to use MicroG/GmsCore for Google login without root. |  |
+| [Unlock Pro](#unlock-pro) | Forces AccessState status to ConfirmedPro and marks RevenueCat entitlements as active. |  |
+
+</details>
+
 <details open>
 <summary>📦 Jain Panchang&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
