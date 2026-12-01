@@ -29,6 +29,12 @@ private object SharedServiceCheckFingerprint : Fingerprint(
     strings = listOf("Google Play Services not available"),
 )
 
+private object SharedGoogleSignatureVerifierFingerprint : Fingerprint(
+    returnType = "Z",
+    parameters = listOf("Landroid/content/pm/PackageInfo;", "Z"),
+    strings = listOf("Unable to obtain package certificate history."),
+)
+
 private object SharedCredentialProviderFrameworkClassFingerprint : Fingerprint(
     returnType = "V",
     strings = listOf(
@@ -122,6 +128,7 @@ internal fun createGmsCoreSupportPatch(
 
         runCatching { SharedGooglePlayUtilityFingerprint.method }.getOrNull()?.returnEarly(0)
         runCatching { SharedServiceCheckFingerprint.method }.getOrNull()?.returnEarly()
+        runCatching { SharedGoogleSignatureVerifierFingerprint.method }.getOrNull()?.returnEarly(true)
         runCatching { SharedCredentialProviderFrameworkIsAvailableFingerprint.method }.getOrNull()?.returnEarly(false)
         runCatching { SharedCredentialProviderPlayServicesIsAvailableFingerprint.method }.getOrNull()?.returnEarly(true)
 
