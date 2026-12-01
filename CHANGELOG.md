@@ -1,3 +1,17 @@
+## [1.2.0](https://github.com/Adish08/morphe-patches/compare/v1.1.0...v1.2.0) (2026-12-01)
+
+### 🐛 Bug Fixes
+
+* bypass GoogleSignatureVerifier in GmsCore support for LingQ Google login ([be8c947](https://github.com/Adish08/morphe-patches/commit/be8c9476bb598969ed8b1306344eb2618c056f85))
+* resolve LingQ onboarding crash and add GmsCore support ([1e2b73d](https://github.com/Adish08/morphe-patches/commit/1e2b73df0c84d72061309fb1f28c8b7ba0b1cf5b))
+
+### ✨ New Features
+
+* add 7 music apps (Lehra Pro/Sarangi/Ultimate, Rhythm, Perfect Piano, ORG 2026, Bandish) ([66085ce](https://github.com/Adish08/morphe-patches/commit/66085cef2f12485918c7b74234ee9c202b46f207))
+* add AstroSage, Blinkist, and Headway patches (Unlock Premium, GmsCore support, Disable update check) ([d52606e](https://github.com/Adish08/morphe-patches/commit/d52606e4242dd74e8fbd5f1e43ec47e480f95167))
+* add Disable update check patch for all apps and support Jain Panchang 10.4.2 ([5fb8cdf](https://github.com/Adish08/morphe-patches/commit/5fb8cdf8c14583d751d4597e597149d1d6c986aa))
+* add LingQ (com.linguist) Unlock Premium patch ([b70fc63](https://github.com/Adish08/morphe-patches/commit/b70fc63cfde80324fed7e1172b0ca69a8ea55491))
+
 ## [1.1.0](https://github.com/Adish08/morphe-patches/compare/v1.0.0...v1.1.0) (2026-11-30)
 
 ### ✨ New Features

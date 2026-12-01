@@ -79,9 +79,9 @@ Compatibility: `com.jaindarshan.panchangtithi` `10.2` (APKS split bundle).
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.1.0](https://github.com/Adish08/morphe-patches/releases/tag/v1.1.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;4 patches total
+> **[v1.2.0](https://github.com/Adish08/morphe-patches/releases/tag/v1.2.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;39 patches total
 <details open>
-<summary>📦 One4Wall&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
+<summary>📦 One4Wall&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
 
 **🎯 Supported versions:**
@@ -92,24 +92,225 @@ Compatibility: `com.jaindarshan.panchangtithi` `10.2` (APKS split bundle).
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
+| [Disable update check](#disable-update-check) | Disables Play Store update checks by setting android:versionCode to Int.MAX_VALUE. |  |
 | [GmsCore support](#gmscore-support) | Allows One4Wall to use MicroG/GmsCore for Google login without root. |  |
 | [Unlock Pro](#unlock-pro) | Forces AccessState status to ConfirmedPro and marks RevenueCat entitlements as active. |  |
 
 </details>
 
 <details open>
-<summary>📦 Jain Panchang&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
+<summary>📦 LingQ&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
 
 **🎯 Supported versions:**
 
-| 10.2 |
+| 7.0.36 |
 | :---: |
+| Verified build |  |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
+| [Disable update check](#disable-update-check) | Disables Play Store update checks by setting android:versionCode to Int.MAX_VALUE. |  |
+| [GmsCore support](#gmscore-support) | Allows LingQ to use MicroG/GmsCore for Google login without root. |  |
+| [Unlock Premium](#unlock-premium) | Forces LingQ account tier to PLUS with lifetime premium and removes local card limits. |  |
+
+</details>
+
+<details open>
+<summary>📦 Jain Panchang&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 10.4.2 | 10.2 |
+| :---: | :---: |
+| Verified build |  |  |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Disable update check](#disable-update-check) | Disables Play Store update checks by setting android:versionCode to Int.MAX_VALUE. |  |
 | [Premium unlock](#premium-unlock) | Unlocks premium features by faking active subscriptions and purchases. |  |
 | [Remove ads](#remove-ads) | Disables banner, interstitial, rewarded, app open, and native ads. |  |
+
+</details>
+
+<details open>
+<summary>📦 AstroSage Kundli&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 32.6 |
+| :---: |
+| Verified build |  |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Disable update check](#disable-update-check) | Disables Play Store update checks by setting android:versionCode to Int.MAX_VALUE. |  |
+| [GmsCore support](#gmscore-support) | Allows AstroSage Kundli to use MicroG/GmsCore for Google login without root. |  |
+| [Unlock Premium](#unlock-premium) | Sets AstroSage active user plan to Dhruv/top-tier (plan 11) and removes plan-gated ads. |  |
+
+</details>
+
+<details open>
+<summary>📦 Blinkist&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 10.10.13 |
+| :---: |
+| Verified build |  |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Disable update check](#disable-update-check) | Disables Play Store update checks by setting android:versionCode to Int.MAX_VALUE. |  |
+| [GmsCore support](#gmscore-support) | Allows Blinkist to use MicroG/GmsCore for Google login without root. |  |
+| [Unlock Premium](#unlock-premium) | Forces Blinkist UserAccess.accessType to AccessType.PREMIUM. |  |
+
+</details>
+
+<details open>
+<summary>📦 Headway&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 3.184.0 |
+| :---: |
+| Verified build |  |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Disable update check](#disable-update-check) | Disables Play Store update checks by setting android:versionCode to Int.MAX_VALUE. |  |
+| [GmsCore support](#gmscore-support) | Allows Headway to use MicroG/GmsCore for Google login without root. |  |
+| [Unlock Premium](#unlock-premium) | Forces Headway DatabaseUser subscription flags (isSubscriptionActive & autoRenewing) to true. |  |
+
+</details>
+
+<details open>
+<summary>📦 Lehra Studio Pro&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 2.8.1 |
+| :---: |
+| Verified build |  |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Disable update check](#disable-update-check) | Disables Play Store update checks by setting android:versionCode to Int.MAX_VALUE. |  |
+| [GmsCore support](#gmscore-support) | Allows Lehra Studio Pro to use MicroG/GmsCore for Google login without root. |  |
+| [Unlock Premium](#unlock-premium) | Forces Lehra Studio Pro/Studio/Subscription/Upgraded flags to true. |  |
+
+</details>
+
+<details open>
+<summary>📦 Lehra Studio Sarangi&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 2.6.0 |
+| :---: |
+| Verified build |  |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Disable update check](#disable-update-check) | Disables Play Store update checks by setting android:versionCode to Int.MAX_VALUE. |  |
+| [GmsCore support](#gmscore-support) | Allows Lehra Studio Sarangi to use MicroG/GmsCore for Google login without root. |  |
+| [Unlock Premium](#unlock-premium) | Forces Lehra Studio Pro/Studio/Subscription/Upgraded flags to true. |  |
+
+</details>
+
+<details open>
+<summary>📦 Lehra Studio Ultimate&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 3.1.9 |
+| :---: |
+| Verified build |  |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Disable update check](#disable-update-check) | Disables Play Store update checks by setting android:versionCode to Int.MAX_VALUE. |  |
+| [GmsCore support](#gmscore-support) | Allows Lehra Studio Ultimate to use MicroG/GmsCore for Google login without root. |  |
+| [Unlock Premium](#unlock-premium) | Forces Lehra Studio Pro/Studio/Subscription/Upgraded flags to true. |  |
+
+</details>
+
+<details open>
+<summary>📦 Rhythm with Tabla & Tanpura&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 6.29.1 |
+| :---: |
+| Verified build |  |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Disable update check](#disable-update-check) | Disables Play Store update checks by setting android:versionCode to Int.MAX_VALUE. |  |
+| [GmsCore support](#gmscore-support) | Allows Rhythm with Tabla & Tanpura to use MicroG/GmsCore for Google login without root. |  |
+| [Unlock Premium](#unlock-premium) | Unlocks all premium Taals and variations in Rhythm with Tabla & Tanpura. |  |
+
+</details>
+
+<details open>
+<summary>📦 Perfect Piano&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 7.7.0 |
+| :---: |
+| Verified build |  |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Disable update check](#disable-update-check) | Disables Play Store update checks by setting android:versionCode to Int.MAX_VALUE. |  |
+| [GmsCore support](#gmscore-support) | Allows Perfect Piano to use MicroG/GmsCore for Google login without root. |  |
+| [Unlock Premium](#unlock-premium) | Unlocks VIP / ad-free mode in Perfect Piano. |  |
+
+</details>
+
+<details open>
+<summary>📦 ORG 2026 (Music Studio)&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 2026.12.03 |
+| :---: |
+| Verified build |  |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Disable update check](#disable-update-check) | Disables Play Store update checks by setting android:versionCode to Int.MAX_VALUE. |  |
+| [GmsCore support](#gmscore-support) | Allows ORG 2026 (Music Studio) to use MicroG/GmsCore for Google login without root. |  |
+| [Unlock Premium](#unlock-premium) | Unlocks ms_premium, ms_data, ms_usbmidi, and ms_microphone in ORG 2026 / Music Studio. |  |
+
+</details>
+
+<details open>
+<summary>📦 Bandish&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 1.6.3 |
+| :---: |
+| Verified build |  |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Disable update check](#disable-update-check) | Disables Play Store update checks by setting android:versionCode to Int.MAX_VALUE. |  |
+| [GmsCore support](#gmscore-support) | Allows Bandish to use MicroG/GmsCore for Google login without root. |  |
+| [Unlock Premium](#unlock-premium) | Disables AdMob banner ads and enables RevenueCat entitlements when present in Bandish. |  |
 
 </details>
 
