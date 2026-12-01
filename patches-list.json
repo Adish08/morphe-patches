@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "patches": [
     {
       "name": "Disable update check",
@@ -820,6 +820,40 @@
               "isExperimental": false,
               "minSdk": null,
               "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Spoof app identity",
+      "description": "Spoofs AstroSage original package name and release signature hash for AI chat and login APIs.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.ojassoft.astrosage",
+          "name": "AstroSage Kundli",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#FF6F00",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "32.6",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 23,
+              "description": "Verified build"
             },
             {
               "version": null,

@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-01T06:52:55",
-  "description": "## [1.2.1](https://github.com/Adish08/morphe-patches/compare/v1.2.0...v1.2.1) (2026-12-01)\n\n### 🐛 Bug Fixes\n\n* match CredentialProviderFrameworkImpl via CredManProvService tag for AstroSage ([3b08eed](https://github.com/Adish08/morphe-patches/commit/3b08eed7f229c14255d3989dcb65c3c5ebf937f2))",
-  "download_url": "https://github.com/Adish08/morphe-patches/releases/download/v1.2.1/patches-1.2.1.mpp",
+  "created_at": "2026-12-01T07:41:29",
+  "description": "## [1.2.2](https://github.com/Adish08/morphe-patches/compare/v1.2.1...v1.2.2) (2026-12-01)\n\n### 🐛 Bug Fixes\n\n* **astrosage:** spoof original package name and release signature hash for AI & login APIs ([e57873d](https://github.com/Adish08/morphe-patches/commit/e57873d141cf8f98cd4869aabf6d7a9bcc2b5520))",
+  "download_url": "https://github.com/Adish08/morphe-patches/releases/download/v1.2.2/patches-1.2.2.mpp",
   "signature_download_url": "",
-  "version": "1.2.1"
+  "version": "1.2.2"
 }
