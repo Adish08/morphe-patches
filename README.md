@@ -1,6 +1,6 @@
 # Morphe Patches
 
-Custom Morphe patches for Android applications (**Jain Panchang**, **One4Wall**, **LingQ**, and more).
+Custom Morphe patches for Android applications (**AstroSage**, **Blinkist**, **Headway**, **Jain Panchang**, **LingQ**, **One4Wall**, and more).
 
 <a href="https://morphe.software/add-source?github=adish08/morphe-patches">
   <img src="https://github.com/MorpheApp/morphe-patches-template/raw/main/.github/assets/add-to-morphe.svg" alt="Add to Morphe" height="36" />
@@ -15,6 +15,27 @@ Custom Morphe patches for Android applications (**Jain Panchang**, **One4Wall**,
 | Patch | Default | What it does |
 |-------|---------|--------------|
 | **Disable update check** | on | Sets `android:versionCode` to `2147483647` so Play Store does not prompt for or overwrite the patched app with updates |
+
+### AstroSage Kundli (`com.ojassoft.astrosage` v32.6+)
+
+| Patch | Default | What it does |
+|-------|---------|--------------|
+| **Unlock Premium** | on | Forces `CUtils` active user plan to Dhruv/top-tier (plan `11`) and disables plan-gated ads |
+| **GmsCore support** | on | Redirects Google Play Services & CredentialManager calls to MicroG/GmsCore (`app.revanced.android.gms`) |
+
+### Blinkist (`com.blinkslabs.blinkist.android` v10.10.13+)
+
+| Patch | Default | What it does |
+|-------|---------|--------------|
+| **Unlock Premium** | on | Forces `UserAccess.accessType` to `AccessType.PREMIUM` |
+| **GmsCore support** | on | Redirects Google Play Services calls to MicroG/GmsCore (`app.revanced.android.gms`) |
+
+### Headway (`com.headway.books` v3.184.0+)
+
+| Patch | Default | What it does |
+|-------|---------|--------------|
+| **Unlock Premium** | on | Forces `DatabaseUser.isSubscriptionActive` and `isSubscriptionAutoRenewing` to `true` |
+| **GmsCore support** | on | Redirects Google Play Services & CredentialManager calls to MicroG/GmsCore (`app.revanced.android.gms`) |
 
 ### LingQ (`com.linguist` v7.0.36+)
 

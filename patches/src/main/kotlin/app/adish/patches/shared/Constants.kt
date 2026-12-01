@@ -27,4 +27,37 @@ object Constants {
             AppTarget(version = null, isExperimental = true),
         )
     )
+
+    val COMPATIBILITY_ASTROSAGE = Compatibility(
+        name = "AstroSage Kundli",
+        packageName = "com.ojassoft.astrosage",
+        apkFileType = ApkFileType.XAPK,
+        appIconColor = 0xFF6F00,
+        targets = listOf(
+            AppTarget(version = "32.6", minSdk = 23, description = "Verified build"),
+            AppTarget(version = null, isExperimental = true),
+        )
+    )
+
+    val COMPATIBILITY_BLINKIST = Compatibility(
+        name = "Blinkist",
+        packageName = "com.blinkslabs.blinkist.android",
+        apkFileType = ApkFileType.APKM,
+        appIconColor = 0x2CE080,
+        targets = listOf(
+            AppTarget(version = "10.10.13", minSdk = 29, description = "Verified build"),
+            AppTarget(version = null, isExperimental = true),
+        )
+    )
+
+    val COMPATIBILITY_HEADWAY = Compatibility(
+        name = "Headway",
+        packageName = "com.headway.books",
+        apkFileType = ApkFileType.APKM,
+        appIconColor = 0x0066FF,
+        targets = listOf(
+            AppTarget(version = "3.184.0", minSdk = 32, description = "Verified build"),
+            AppTarget(version = null, isExperimental = true),
+        )
+    )
 }

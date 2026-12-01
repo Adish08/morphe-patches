@@ -89,6 +89,183 @@
               "description": null
             }
           ]
+        },
+        {
+          "packageName": "com.ojassoft.astrosage",
+          "name": "AstroSage Kundli",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#FF6F00",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "32.6",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 23,
+              "description": "Verified build"
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        },
+        {
+          "packageName": "com.blinkslabs.blinkist.android",
+          "name": "Blinkist",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#2CE080",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "10.10.13",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": "Verified build"
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        },
+        {
+          "packageName": "com.headway.books",
+          "name": "Headway",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#0066FF",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "3.184.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 32,
+              "description": "Verified build"
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "GmsCore support",
+      "description": "Allows AstroSage Kundli to use MicroG/GmsCore for Google login without root.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.ojassoft.astrosage",
+          "name": "AstroSage Kundli",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#FF6F00",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "32.6",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 23,
+              "description": "Verified build"
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "GmsCore support",
+      "description": "Allows Blinkist to use MicroG/GmsCore for Google login without root.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.blinkslabs.blinkist.android",
+          "name": "Blinkist",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#2CE080",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "10.10.13",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": "Verified build"
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "GmsCore support",
+      "description": "Allows Headway to use MicroG/GmsCore for Google login without root.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.headway.books",
+          "name": "Headway",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#0066FF",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "3.184.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 32,
+              "description": "Verified build"
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
         }
       ],
       "options": []
@@ -230,6 +407,108 @@
               "isExperimental": false,
               "minSdk": null,
               "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock Premium",
+      "description": "Sets AstroSage active user plan to Dhruv/top-tier (plan 11) and removes plan-gated ads.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.ojassoft.astrosage",
+          "name": "AstroSage Kundli",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#FF6F00",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "32.6",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 23,
+              "description": "Verified build"
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock Premium",
+      "description": "Forces Blinkist UserAccess.accessType to AccessType.PREMIUM.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.blinkslabs.blinkist.android",
+          "name": "Blinkist",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#2CE080",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "10.10.13",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": "Verified build"
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock Premium",
+      "description": "Forces Headway DatabaseUser subscription flags (isSubscriptionActive & autoRenewing) to true.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.headway.books",
+          "name": "Headway",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#0066FF",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "3.184.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 32,
+              "description": "Verified build"
             },
             {
               "version": null,

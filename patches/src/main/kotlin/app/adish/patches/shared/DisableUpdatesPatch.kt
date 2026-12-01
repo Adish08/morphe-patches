@@ -1,5 +1,8 @@
 package app.adish.patches.shared
 
+import app.adish.patches.shared.Constants.COMPATIBILITY_ASTROSAGE
+import app.adish.patches.shared.Constants.COMPATIBILITY_BLINKIST
+import app.adish.patches.shared.Constants.COMPATIBILITY_HEADWAY
 import app.adish.patches.shared.Constants.COMPATIBILITY_JAINPANCHANG
 import app.adish.patches.shared.Constants.COMPATIBILITY_LINGQ
 import app.morphe.patcher.patch.patch
@@ -16,6 +19,9 @@ val disableUpdatesPatch = patch(
         ONE4WALL,
         COMPATIBILITY_LINGQ,
         COMPATIBILITY_JAINPANCHANG,
+        COMPATIBILITY_ASTROSAGE,
+        COMPATIBILITY_BLINKIST,
+        COMPATIBILITY_HEADWAY,
     )
 
     execute {
