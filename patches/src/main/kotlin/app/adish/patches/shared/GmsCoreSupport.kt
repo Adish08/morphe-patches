@@ -49,6 +49,17 @@ private object SharedCredentialProviderFrameworkIsAvailableFingerprint : Fingerp
     parameters = listOf(),
 )
 
+private object SharedCredentialProviderFrameworkByTagClassFingerprint : Fingerprint(
+    returnType = "V",
+    strings = listOf("CredManProvService"),
+)
+
+private object SharedCredentialProviderFrameworkByTagIsAvailableFingerprint : Fingerprint(
+    classFingerprint = SharedCredentialProviderFrameworkByTagClassFingerprint,
+    returnType = "Z",
+    parameters = listOf(),
+)
+
 private object SharedCredentialProviderPlayServicesIsAvailableFingerprint : Fingerprint(
     definingClass = "Landroidx/credentials/playservices/CredentialProviderPlayServicesImpl;",
     name = "isAvailableOnDevice",
@@ -130,6 +141,7 @@ internal fun createGmsCoreSupportPatch(
         runCatching { SharedServiceCheckFingerprint.method }.getOrNull()?.returnEarly()
         runCatching { SharedGoogleSignatureVerifierFingerprint.method }.getOrNull()?.returnEarly(true)
         runCatching { SharedCredentialProviderFrameworkIsAvailableFingerprint.method }.getOrNull()?.returnEarly(false)
+        runCatching { SharedCredentialProviderFrameworkByTagIsAvailableFingerprint.method }.getOrNull()?.returnEarly(false)
         runCatching { SharedCredentialProviderPlayServicesIsAvailableFingerprint.method }.getOrNull()?.returnEarly(true)
 
         val exactReplacements = listOf(
