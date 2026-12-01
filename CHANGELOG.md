@@ -1,3 +1,9 @@
+## [1.2.3](https://github.com/Adish08/morphe-patches/compare/v1.2.2...v1.2.3) (2026-12-01)
+
+### 🐛 Bug Fixes
+
+* **astrosage:** spoof utils.CUtils.c1 signature hash and X-Android-Package headers ([0585529](https://github.com/Adish08/morphe-patches/commit/0585529ceff4ac9d86ebf173f231a2add63ba587))
+
 ## [1.2.2](https://github.com/Adish08/morphe-patches/compare/v1.2.1...v1.2.2) (2026-12-01)
 
 ### 🐛 Bug Fixes

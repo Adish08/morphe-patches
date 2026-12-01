@@ -79,7 +79,7 @@ Compatibility: `com.jaindarshan.panchangtithi` `10.2` (APKS split bundle).
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.2.2](https://github.com/Adish08/morphe-patches/releases/tag/v1.2.2)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;40 patches total
+> **[v1.2.3](https://github.com/Adish08/morphe-patches/releases/tag/v1.2.3)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;40 patches total
 <details open>
 <summary>📦 One4Wall&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
