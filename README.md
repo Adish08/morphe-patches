@@ -16,6 +16,16 @@ Custom Morphe patches for Android applications (**AstroSage**, **Blinkist**, **H
 |-------|---------|--------------|
 | **Disable update check** | on | Sets `android:versionCode` to `2147483647` so Play Store does not prompt for or overwrite the patched app with updates |
 
+### Music Apps (`Lehra Studio Pro/Sarangi/Ultimate`, `Rhythm`, `Perfect Piano`, `ORG 2026`, `Bandish`)
+
+| App | Package | Patches |
+|---|---|---|
+| **Lehra Studio Pro / Sarangi / Ultimate** | `au.com.lehrastudio.lehrastudio{pro,sarangi,ultimate}` | `Unlock Premium` (`PreferencesManager`), `GmsCore support`, `Disable update check` |
+| **Rhythm with Tabla & Tanpura** | `com.psslabs.rhythm` | `Unlock Premium` (`Taal`/`TaalVariation`), `GmsCore support`, `Disable update check` |
+| **Perfect Piano** | `com.gamestar.pianoperfect` | `Unlock Premium` (`managed_remove_ad` VIP), `GmsCore support`, `Disable update check` |
+| **ORG 2026 (Music Studio)** | `com.sofeh.android.musicstudio3` | `Unlock Premium` (`ms_premium`/`ms_data`/`ms_usbmidi`/`ms_microphone`), `GmsCore support`, `Disable update check` |
+| **Bandish** | `com.pm2877.bandish` | `Unlock Premium` (AdMob banner block + RevenueCat), `GmsCore support`, `Disable update check` |
+
 ### AstroSage Kundli (`com.ojassoft.astrosage` v32.6+)
 
 | Patch | Default | What it does |
