@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "2.0.0",
+  "version": "1.2.0",
   "patches": [
     {
       "name": "Disable update check",
@@ -1010,6 +1010,40 @@
       "category": null,
       "compatiblePackages": [
         {
+          "packageName": "au.com.lehrastudio.lehrastudiopro",
+          "name": "Lehra Studio Pro",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#8E24AA",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "2.8.1",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 23,
+              "description": "Verified build"
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock Premium",
+      "description": "Forces Lehra Studio Pro/Studio/Subscription/Upgraded flags to true.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
           "packageName": "au.com.lehrastudio.lehrastudiosarangi",
           "name": "Lehra Studio Sarangi",
           "description": null,
@@ -1054,40 +1088,6 @@
           "targets": [
             {
               "version": "3.1.9",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": 23,
-              "description": "Verified build"
-            },
-            {
-              "version": null,
-              "versionCodes": null,
-              "isExperimental": true,
-              "minSdk": null,
-              "description": null
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
-      "name": "Unlock Premium",
-      "description": "Forces Lehra Studio Pro/Studio/Subscription/Upgraded flags to true.",
-      "default": true,
-      "category": null,
-      "compatiblePackages": [
-        {
-          "packageName": "au.com.lehrastudio.lehrastudiopro",
-          "name": "Lehra Studio Pro",
-          "description": null,
-          "apkFileType": "XAPK",
-          "appIconColor": "#8E24AA",
-          "signatures": null,
-          "formFactor": "MOBILE",
-          "targets": [
-            {
-              "version": "2.8.1",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": 23,
